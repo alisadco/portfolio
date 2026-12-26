@@ -25,11 +25,13 @@ In Nginx Proxy Manager, add a **Proxy Host**:
 
 | Field | Value |
 |---|---|
-| Domain names | `alisadco.com` |
+| Domain names | `portfolio.alisadco.com` |
 | Scheme | `http` |
 | Forward hostname | the TrueNAS IP address |
 | Forward port | `8089` |
 | SSL tab | **Request a new SSL Certificate**, with **Force SSL** on |
+
+Leave **Cache Assets** off. With it on, browsers can keep an old stylesheet for a day after a deploy.
 
 The domain has to point to your public address, and your router has to forward ports 80 and 443 to the proxy.
 
