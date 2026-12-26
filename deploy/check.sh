@@ -9,6 +9,7 @@ for try in 1 2 3 4 5 6 7 8 9 10; do
 done
 
 files=$( { grep -oE '(src|href)="[^"]+"' $root/index.html | cut -d'"' -f2
+           grep -oE 'srcset="[^"]+"' $root/index.html | cut -d'"' -f2 | tr ',' '\n' | awk '{print $1}'
            grep -oE 'url\([^)]+\)' $root/style.css | sed 's/^url(//; s/)$//'
          } | grep -vE '^(https?:|mailto:|#)' | sort -u )
 [ -n "$files" ] || { echo "Found no files to check"; exit 1; }

@@ -7,10 +7,12 @@
 <meta name="description" content="Ali Al-Abbas is a software engineer in Detroit who builds full-stack apps with React, Spring Boot and PostgreSQL, and automates the tests behind them.">
 <meta property="og:title" content="Ali Al-Abbas, software engineer">
 <meta property="og:description" content="Full-stack apps, test automation and web migration. Detroit, MI.">
-<meta name="theme-color" content="#c4161c">
+<meta name="theme-color" content="#f3f0f0">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#projects">Skip to projects</a>
@@ -28,45 +30,17 @@
 
   <div class="wrap intro">
     <div class="words">
-      <h1>Software engineer who also fixes cars</h1>
-      <p>I build full-stack apps with React, Spring Boot and PostgreSQL, and automate the tests that decide whether they ship. When I’m not at a keyboard, I’m a mobile mechanic in Detroit.</p>
+      <h1>Software engineer in Detroit</h1>
+      <p>I build full-stack apps with React, Spring Boot and PostgreSQL, and automate the tests that decide whether they ship.</p>
       <p class="actions">
-        <a class="button light" href="#projects">See my projects</a>
+        <a class="button red" href="#projects">See my projects</a>
         <a class="button line" href="mailto:alisadco99@gmail.com">Email me</a>
       </p>
+      <p class="profiles"><a href="https://github.com/alisadco">GitHub</a><a href="https://linkedin.com/in/alialabbas420360">LinkedIn</a></p>
     </div>
-  </div>
 
-  <!-- the sidewall lettering is the tech stack -->
-  <svg class="tire" viewBox="-500 -500 1000 1000" aria-hidden="true">
-    <defs>
-      <path id="top-arc" d="M-352 0A352 352 0 0 1 352 0"/>
-      <path id="low-arc" d="M352 0A352 352 0 0 1 -352 0"/>
-      <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f2f1"/><stop offset="1" stop-color="#a9a3a3"/></linearGradient>
-      <linearGradient id="rubber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b3536"/><stop offset="1" stop-color="#1a1617"/></linearGradient>
-      <path id="spoke" d="M-40 -58L-27 -262H27L40 -58Z"/>
-    </defs>
-    <circle r="470" fill="#151112"/>
-    <g id="wheel">
-      <circle r="478" fill="none" stroke="#151112" stroke-width="36" pathLength="360" stroke-dasharray="4 2"/>
-      <circle r="446" fill="none" stroke="#373132" stroke-width="22" pathLength="360" stroke-dasharray="3 3"/>
-      <circle r="430" fill="url(#rubber)"/>
-      <circle r="412" fill="none" stroke="#4b4445" stroke-width="3"/>
-      <circle r="308" fill="none" stroke="#4b4445" stroke-width="3"/>
-      <g class="lettering">
-        <text><textPath href="#top-arc" startOffset="50%">REACT  •  SPRING BOOT  •  JAVA  •  SQL</textPath></text>
-        <text><textPath href="#low-arc" startOffset="50%">DOCKER  •  JENKINS  •  SELENIUM  •  AWS</textPath></text>
-      </g>
-      <circle r="290" fill="url(#metal)"/>
-      <circle r="262" fill="#221d1e"/>
-      <circle r="185" fill="#4a4344"/><circle r="168" fill="#352f30"/>
-      <g fill="#8a8384" transform="translate(7 9)"><use href="#spoke"/><use href="#spoke" transform="rotate(72)"/><use href="#spoke" transform="rotate(144)"/><use href="#spoke" transform="rotate(216)"/><use href="#spoke" transform="rotate(288)"/></g>
-      <g fill="url(#metal)"><use href="#spoke"/><use href="#spoke" transform="rotate(72)"/><use href="#spoke" transform="rotate(144)"/><use href="#spoke" transform="rotate(216)"/><use href="#spoke" transform="rotate(288)"/></g>
-      <circle r="88" fill="url(#metal)"/>
-      <circle r="62" fill="none" stroke="#2a2425" stroke-width="16" stroke-linecap="round" pathLength="5" stroke-dasharray="0 1"/>
-      <circle r="34" fill="#c4161c"/>
-    </g>
-  </svg>
+    <img class="portrait" src="img/ali-560.webp" srcset="img/ali-280.webp 280w, img/ali-560.webp 560w" sizes="(max-width: 719px) 112px, 260px" width="560" height="560" fetchpriority="high" alt="Ali Al-Abbas">
+  </div>
 </header>
 
 <main>
@@ -84,7 +58,7 @@
       </div>
 
       <figure class="main-shot">
-        <a class="shot" href="img/treadway-board.webp"><img src="img/treadway-board.webp" width="1800" height="875" alt="TreadWay ticket board with columns for Estimate, Waiting on parts, In the bay, Ready for pickup and Invoice"></a>
+        <a class="shot" href="img/treadway-board.webp"><img loading="lazy" decoding="async" src="img/treadway-board.webp" srcset="img/treadway-board-800.webp 800w, img/treadway-board-1200.webp 1200w, img/treadway-board.webp 1800w" sizes="(min-width: 1334px) 1200px, 90vw" width="1800" height="875" alt="TreadWay ticket board with columns for Estimate, Waiting on parts, In the bay, Ready for pickup and Invoice"></a>
       </figure>
 
       <div class="points">
@@ -94,9 +68,9 @@
       </div>
 
       <div class="shots three">
-        <figure><a class="shot" href="img/treadway-ticket.webp"><img loading="lazy" src="img/treadway-ticket.webp" width="1800" height="1125" alt="A ticket with its customer, vehicle, services, tax and payment"></a><figcaption>A ticket, with tax and payment</figcaption></figure>
-        <figure><a class="shot" href="img/treadway-inventory.webp"><img loading="lazy" src="img/treadway-inventory.webp" width="1800" height="1125" alt="Inventory list with low-stock items highlighted"></a><figcaption>Inventory, low stock marked</figcaption></figure>
-        <figure><a class="shot" href="img/treadway-reports.webp"><img loading="lazy" src="img/treadway-reports.webp" width="1800" height="1125" alt="Revenue and profit chart by day"></a><figcaption>Revenue and profit by day</figcaption></figure>
+        <figure><a class="shot" href="img/treadway-ticket.webp"><img loading="lazy" decoding="async" src="img/treadway-ticket.webp" srcset="img/treadway-ticket-800.webp 800w, img/treadway-ticket.webp 1800w" sizes="(min-width: 1334px) 382px, (min-width: 720px) 29vw, 90vw" width="1800" height="1125" alt="A ticket with its customer, vehicle, services, tax and payment"></a><figcaption>A ticket, with tax and payment</figcaption></figure>
+        <figure><a class="shot" href="img/treadway-inventory.webp"><img loading="lazy" decoding="async" src="img/treadway-inventory.webp" srcset="img/treadway-inventory-800.webp 800w, img/treadway-inventory.webp 1800w" sizes="(min-width: 1334px) 382px, (min-width: 720px) 29vw, 90vw" width="1800" height="1125" alt="Inventory list with low-stock items highlighted"></a><figcaption>Inventory, low stock marked</figcaption></figure>
+        <figure><a class="shot" href="img/treadway-reports.webp"><img loading="lazy" decoding="async" src="img/treadway-reports.webp" srcset="img/treadway-reports-800.webp 800w, img/treadway-reports.webp 1800w" sizes="(min-width: 1334px) 382px, (min-width: 720px) 29vw, 90vw" width="1800" height="1125" alt="Revenue and profit chart by day"></a><figcaption>Revenue and profit by day</figcaption></figure>
       </div>
       <p class="note">Screenshots use made-up customers and sales.</p>
 
@@ -125,8 +99,8 @@
       </div>
 
       <div class="shots two">
-        <figure><a class="shot" href="img/migration-report.webp"><img loading="lazy" src="img/migration-report.webp" width="1800" height="1200" alt="Migration report listing 11 problems, ranked high, medium and low"></a><figcaption>The report, worst problems first</figcaption></figure>
-        <figure><a class="shot" href="img/migration-matches.webp"><img loading="lazy" src="img/migration-matches.webp" width="1800" height="1200" alt="Table showing how each old page was matched to a new one"></a><figcaption>How each old page was paired with a new one</figcaption></figure>
+        <figure><a class="shot" href="img/migration-report.webp"><img loading="lazy" decoding="async" src="img/migration-report.webp" srcset="img/migration-report-800.webp 800w, img/migration-report-1200.webp 1200w, img/migration-report.webp 1800w" sizes="(min-width: 1334px) 586px, (min-width: 720px) 44vw, 90vw" width="1800" height="1200" alt="Migration report listing 11 problems, ranked high, medium and low"></a><figcaption>The report, worst problems first</figcaption></figure>
+        <figure><a class="shot" href="img/migration-matches.webp"><img loading="lazy" decoding="async" src="img/migration-matches.webp" srcset="img/migration-matches-800.webp 800w, img/migration-matches-1200.webp 1200w, img/migration-matches.webp 1800w" sizes="(min-width: 1334px) 586px, (min-width: 720px) 44vw, 90vw" width="1800" height="1200" alt="Table showing how each old page was matched to a new one"></a><figcaption>How each old page was paired with a new one</figcaption></figure>
       </div>
 
       <div class="result">
@@ -207,6 +181,5 @@
   <button type="button" autofocus>Close</button>
   <img alt="">
 </dialog>
-<script src="script.js"></script>
 </body>
 </html>

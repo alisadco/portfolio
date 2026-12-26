@@ -8,9 +8,9 @@ Plain HTML, CSS and a little JavaScript, with no build step. Open `index.html`, 
 
 | File | What it holds |
 |---|---|
-| `index.html` | All the text, and the tire drawing |
+| `index.html` | All the text |
 | `style.css` | Colors, type and layout |
-| `script.js` | The rolling tire and the screenshot viewer |
-| `img` | Screenshots of [TreadWay](https://github.com/alisadco/TreadWay) (with made-up data) and [Migration Checker](https://github.com/alisadco/MigrationChecker) (its built-in demo) |
+| `script.js` | The screenshot viewer |
+| `img` | My photo, and screenshots of [TreadWay](https://github.com/alisadco/TreadWay) (with made-up data) and [Migration Checker](https://github.com/alisadco/MigrationChecker) (its built-in demo). Names ending in a number are smaller copies, by width, for smaller screens |
 | `fonts` | Barlow, under the SIL Open Font License |
 | `Dockerfile`, `Jenkinsfile`, `deploy` | Tests the site and puts it on a TrueNAS server. See [deploy/README.md](deploy/README.md) |
