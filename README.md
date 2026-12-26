@@ -13,3 +13,4 @@ Plain HTML, CSS and a little JavaScript, with no build step. Open `index.html`, 
 | `script.js` | The rolling tire and the screenshot viewer |
 | `img` | Screenshots of [TreadWay](https://github.com/alisadco/TreadWay) (with made-up data) and [Migration Checker](https://github.com/alisadco/MigrationChecker) (its built-in demo) |
 | `fonts` | Barlow, under the SIL Open Font License |
+| `Dockerfile`, `Jenkinsfile`, `deploy` | Tests the site and puts it on a TrueNAS server. See [deploy/README.md](deploy/README.md) |

@@ -1,0 +1,11 @@
+services:
+  web:
+    image: portfolio-web:${TAG:-latest}
+    ports:
+      - "${WEB_PORT:-8089}:80"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
