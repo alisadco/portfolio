@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ali Al-Abbas, software engineer in Detroit</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ali Al-Abbas is a software engineer in Detroit who builds full-stack apps with React, Spring Boot and PostgreSQL, and automates the tests behind them.">
+<meta property="og:title" content="Ali Al-Abbas, software engineer">
+<meta property="og:description" content="Full-stack apps, test automation and web migration. Detroit, MI.">
+<meta name="theme-color" content="#c4161c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="hero">
+  <nav class="wrap" aria-label="Main">
+    <a class="name" href="#top" id="top">Ali Al-Abbas</a>
+    <div class="links">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="wrap intro">
+    <div class="words">
+      <h1>Software engineer who also fixes cars</h1>
+      <p>I build full-stack apps with React, Spring Boot and PostgreSQL, and automate the tests that decide whether they ship. When I’m not at a keyboard, I’m a mobile mechanic in Detroit.</p>
+      <p class="actions">
+        <a class="button light" href="#projects">See my projects</a>
+        <a class="button line" href="mailto:alisadco99@gmail.com">Email me</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- the sidewall lettering is the tech stack -->
+  <svg class="tire" viewBox="-500 -500 1000 1000" aria-hidden="true">
+    <defs>
+      <path id="top-arc" d="M-352 0A352 352 0 0 1 352 0"/>
+      <path id="low-arc" d="M352 0A352 352 0 0 1 -352 0"/>
+      <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f2f1"/><stop offset="1" stop-color="#a9a3a3"/></linearGradient>
+      <linearGradient id="rubber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b3536"/><stop offset="1" stop-color="#1a1617"/></linearGradient>
+      <path id="spoke" d="M-40 -58L-27 -262H27L40 -58Z"/>
+    </defs>
+    <circle r="470" fill="#151112"/>
+    <g id="wheel">
+      <circle r="478" fill="none" stroke="#151112" stroke-width="36" pathLength="360" stroke-dasharray="4 2"/>
+      <circle r="446" fill="none" stroke="#373132" stroke-width="22" pathLength="360" stroke-dasharray="3 3"/>
+      <circle r="430" fill="url(#rubber)"/>
+      <circle r="412" fill="none" stroke="#4b4445" stroke-width="3"/>
+      <circle r="308" fill="none" stroke="#4b4445" stroke-width="3"/>
+      <g class="lettering">
+        <text><textPath href="#top-arc" startOffset="50%">REACT  •  SPRING BOOT  •  JAVA  •  SQL</textPath></text>
+        <text><textPath href="#low-arc" startOffset="50%">DOCKER  •  JENKINS  •  SELENIUM  •  AWS</textPath></text>
+      </g>
+      <circle r="290" fill="url(#metal)"/>
+      <circle r="262" fill="#221d1e"/>
+      <circle r="185" fill="#4a4344"/><circle r="168" fill="#352f30"/>
+      <g fill="#8a8384" transform="translate(7 9)"><use href="#spoke"/><use href="#spoke" transform="rotate(72)"/><use href="#spoke" transform="rotate(144)"/><use href="#spoke" transform="rotate(216)"/><use href="#spoke" transform="rotate(288)"/></g>
+      <g fill="url(#metal)"><use href="#spoke"/><use href="#spoke" transform="rotate(72)"/><use href="#spoke" transform="rotate(144)"/><use href="#spoke" transform="rotate(216)"/><use href="#spoke" transform="rotate(288)"/></g>
+      <circle r="88" fill="url(#metal)"/>
+      <circle r="62" fill="none" stroke="#2a2425" stroke-width="16" stroke-linecap="round" pathLength="5" stroke-dasharray="0 1"/>
+      <circle r="34" fill="#c4161c"/>
+    </g>
+  </svg>
+</header>
+
+<main>
+  <section class="project" id="projects">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <h2>TreadWay</h2>
+          <p class="lead">A shop management app for tire shops that follows each job from estimate to invoice. In active development.</p>
+        </div>
+        <p class="actions">
+          <a class="button red" href="https://treadway.alisadco.com">Open the live app</a>
+          <a class="button line" href="https://github.com/alisadco/TreadWay">View code</a>
+        </p>
+      </div>
+
+      <figure class="main-shot">
+        <a class="shot" href="img/treadway-board.webp"><img src="img/treadway-board.webp" width="1800" height="875" alt="TreadWay ticket board with columns for Estimate, Waiting on parts, In the bay, Ready for pickup and Invoice"></a>
+      </figure>
+
+      <div class="points">
+        <div><h3>Ticket board</h3><p>Drag jobs between columns, with customer and vehicle history behind every card. A job that isn’t fully paid can’t be moved to Invoice.</p></div>
+        <div><h3>Stock that keeps itself right</h3><p>Adding a part to a ticket takes it out of inventory. Search tires by size and print a reorder report when stock runs low.</p></div>
+        <div><h3>Texting and VIN scanning</h3><p>Texts customers through Twilio once they’ve agreed to it. Scans a VIN by camera and decodes it with the NHTSA vehicle database.</p></div>
+      </div>
+
+      <div class="shots three">
+        <figure><a class="shot" href="img/treadway-ticket.webp"><img loading="lazy" src="img/treadway-ticket.webp" width="1800" height="1125" alt="A ticket with its customer, vehicle, services, tax and payment"></a><figcaption>A ticket, with tax and payment</figcaption></figure>
+        <figure><a class="shot" href="img/treadway-inventory.webp"><img loading="lazy" src="img/treadway-inventory.webp" width="1800" height="1125" alt="Inventory list with low-stock items highlighted"></a><figcaption>Inventory, low stock marked</figcaption></figure>
+        <figure><a class="shot" href="img/treadway-reports.webp"><img loading="lazy" src="img/treadway-reports.webp" width="1800" height="1125" alt="Revenue and profit chart by day"></a><figcaption>Revenue and profit by day</figcaption></figure>
+      </div>
+      <p class="note">Screenshots use made-up customers and sales.</p>
+
+      <div class="pipeline">
+        <h3>A failed test stops the release</h3>
+        <p>Jenkins and Docker run these steps on every change to the main branch.</p>
+        <ol>
+          <li><b>Test</b>Backend and frontend, side by side</li>
+          <li><b>Build</b>Docker images</li>
+          <li><b>Browser test</b>Selenium, on those images</li>
+          <li><b>Deploy</b>The same images go live</li>
+        </ol>
+      </div>
+      <p class="tech">React, Java, Spring Boot, PostgreSQL, Docker, Jenkins, Selenium, Twilio API</p>
+    </div>
+  </section>
+
+  <section class="project dark">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <h2>Migration Checker</h2>
+          <p class="lead">A command-line tool that compares an old website with its new version and reports what broke in the move.</p>
+        </div>
+        <p class="actions"><a class="button light" href="https://github.com/alisadco/MigrationChecker">View code</a></p>
+      </div>
+
+      <div class="shots two">
+        <figure><a class="shot" href="img/migration-report.webp"><img loading="lazy" src="img/migration-report.webp" width="1800" height="1200" alt="Migration report listing 11 problems, ranked high, medium and low"></a><figcaption>The report, worst problems first</figcaption></figure>
+        <figure><a class="shot" href="img/migration-matches.webp"><img loading="lazy" src="img/migration-matches.webp" width="1800" height="1200" alt="Table showing how each old page was matched to a new one"></a><figcaption>How each old page was paired with a new one</figcaption></figure>
+      </div>
+
+      <div class="result">
+        <p class="figure"><strong>11 of 11</strong> planted problems found in the built-in demo, with no false alarms</p>
+        <div class="points">
+          <div><h3>Pairs the pages</h3><p>Crawls both sites and matches pages by address, then redirect, then how similar the content is.</p></div>
+          <div><h3>Finds what was lost</h3><p>Missing pages, broken links and images, lost text and forms, and pages newly hidden from search engines.</p></div>
+        </div>
+      </div>
+      <p class="tech">Java, jsoup, HTML</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <article>
+        <div><h3>Mobile Mechanic</h3><p>Detroit, MI</p><p>Jun 2023 to present</p></div>
+        <ul>
+          <li>Diagnose misfires, no-starts and other faults with bidirectional OBD-II scan tools, FORScan, multimeters and ALLDATA.</li>
+          <li>Do major repairs at the customer’s location: clutches, transmission work, suspension, brakes, starters and alternators.</li>
+        </ul>
+      </article>
+      <article>
+        <div><h3>Technical Consultant</h3><p>Perficient, Detroit, MI</p><p>Dec 2021 to May 2023</p></div>
+        <ul>
+          <li>Built automated Selenium tests for a major vehicle OEM’s showroom and details page, cutting manual testing time by 40%.</li>
+          <li>Spearheaded a website migration for a hospital chain, working with an 8-member team to author and publish content.</li>
+        </ul>
+      </article>
+      <article>
+        <div><h3>Tool Technician</h3><p>The Home Depot, Livonia, MI</p><p>Aug 2020 to Dec 2021</p></div>
+        <ul>
+          <li>Diagnosed and repaired small engines, outdoor power equipment and electrical tools, keeping 95% of tools available.</li>
+          <li>Wrote rental contracts, processed invoices and showed customers how to use the tools.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" class="tint">
+    <div class="wrap">
+      <h2>Skills and education</h2>
+      <div class="skills">
+        <dl>
+          <dt>Languages and frameworks</dt><dd>Java, JavaScript, React, Spring Boot, SQL (PostgreSQL)</dd>
+          <dt>Cloud and DevOps</dt><dd>Google Cloud (GCP, Cloud SQL), AWS, Docker, Jenkins</dd>
+          <dt>Testing and tools</dt><dd>Selenium, Git, Unix</dd>
+          <dt>Spoken languages</dt><dd>English, Arabic</dd>
+        </dl>
+        <div>
+          <h3>B.S. in Software Engineering</h3>
+          <p>Western Governors University, April 2024</p>
+          <h3>Certifications</h3>
+          <ul>
+            <li>AWS Certified Cloud Practitioner</li>
+            <li>Google Cloud Digital Leader</li>
+            <li>CompTIA Project+</li>
+            <li>ITIL 4 Foundation</li>
+            <li>Scrum Foundations</li>
+            <li>Google IT Support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Hiring? Let’s talk.</h2>
+    <a class="mail" href="mailto:alisadco99@gmail.com">alisadco99@gmail.com</a>
+    <p><a href="https://linkedin.com/in/alialabbas420360">LinkedIn</a><a href="https://github.com/alisadco">GitHub</a><span>Detroit, MI</span></p>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="Screenshot">
+  <button type="button" autofocus>Close</button>
+  <img alt="">
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
