@@ -1,4 +1,4 @@
-// Runs on the same TrueNAS Jenkins as TreadWay, using the server's own Docker. See deploy/README.md.
+// Runs on the same TrueNAS Jenkins as TreadBay, using the server's own Docker. See deploy/README.md.
 pipeline {
     agent any
     triggers { pollSCM('H/5 * * * *') }   // look for new commits every 5 minutes

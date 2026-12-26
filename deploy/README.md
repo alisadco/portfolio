@@ -1,6 +1,6 @@
 # Deploying to TrueNAS with Jenkins
 
-This uses the Jenkins from [TreadWay's setup](https://github.com/alisadco/TreadWay/blob/main/deploy/README.md). Every 5 minutes it looks for new commits on `main`, then:
+This uses the Jenkins from [TreadBay's setup](https://github.com/alisadco/TreadWay/blob/main/deploy/README.md). Every 5 minutes it looks for new commits on `main`, then:
 
 1. builds the site into an nginx image
 2. starts that image on its own and checks that the page and every file it uses can be opened
