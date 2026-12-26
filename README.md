@@ -10,7 +10,7 @@ Plain HTML, CSS and a little JavaScript, with no build step. Open `index.html`, 
 |---|---|
 | `index.html` | All the text |
 | `style.css` | Colors, type and layout |
-| `script.js` | The screenshot viewer |
+| `script.js` | The menu marker and the screenshot viewer |
 | `img` | My photo, and screenshots of [TreadWay](https://github.com/alisadco/TreadWay) (with made-up data) and [Migration Checker](https://github.com/alisadco/MigrationChecker) (its built-in demo). Names ending in a number are smaller copies, by width, for smaller screens |
 | `fonts` | Barlow, under the SIL Open Font License |
 | `Dockerfile`, `Jenkinsfile`, `deploy` | Tests the site and puts it on a TrueNAS server. See [deploy/README.md](deploy/README.md) |
