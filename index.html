@@ -12,7 +12,7 @@
 <link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <!-- raise the number after ?v= when the file changes, so no browser pairs a new page with an old copy -->
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <script src="script.js?v=3" defer></script>
 </head>
 <body>
@@ -50,23 +50,33 @@
     <h2>Projects</h2>
 
     <article class="project">
-      <a class="shot" href="img/treadbay-board.webp"><img loading="lazy" decoding="async" src="img/treadbay-board.webp" srcset="img/treadbay-board-800.webp 800w, img/treadbay-board-1200.webp 1200w, img/treadbay-board.webp 1800w" sizes="(min-width: 1024px) min(50vw, 640px), 90vw" width="1800" height="875" alt="TreadBay ticket board with columns for Estimate, Waiting on parts, In the bay, Ready for pickup and Invoice"></a>
+      <a class="shot" href="img/treadbay-board.webp?v=2"><img loading="lazy" decoding="async" src="img/treadbay-board.webp?v=2" srcset="img/treadbay-board-800.webp?v=2 800w, img/treadbay-board-1200.webp?v=2 1200w, img/treadbay-board.webp?v=2 1800w" sizes="(min-width: 1024px) min(50vw, 640px), 90vw" width="1800" height="875" alt="TreadBay ticket board with columns from Estimate to Invoice. Cards show tags, deposits and new notes from coworkers"></a>
       <h3>TreadBay</h3>
       <p>A shop management app for tire shops that follows each job from estimate to invoice. In active development.</p>
       <ul class="points">
-        <li>Jobs move across a drag-and-drop board, and one that isn’t fully paid can’t be moved to Invoice.</li>
+        <li>Jobs move across a drag-and-drop board, by mouse or finger, and one that isn’t fully paid can’t be moved to Invoice.</li>
+        <li>Several people can work at once. Everyone’s board stays up to date, and a save from an outdated copy of a ticket is refused, so it can’t overwrite newer work.</li>
+        <li>Each ticket has a private chat for the shop, and new notes show on its card.</li>
+        <li>Owners, managers and techs have different permissions. Payments can’t be deleted, only voided or refunded, with who, when and why on record.</li>
         <li>Adding a part to a ticket takes it out of inventory, and low stock goes on a printable reorder report.</li>
-        <li>Texts customers through Twilio once they’ve agreed to it, and scans and decodes VINs by camera.</li>
+        <li>Scans and decodes VINs by camera, looks up the tire sizes that fit a vehicle, and texts customers through Twilio once they’ve agreed to it.</li>
         <li>Jenkins tests every change to the main branch, including browser tests on the built Docker images. A failed test stops the release.</li>
       </ul>
       <div class="thumbs">
-        <a class="shot" href="img/treadbay-ticket.webp"><img loading="lazy" decoding="async" src="img/treadbay-ticket-800.webp" width="800" height="500" alt="A ticket with its customer, vehicle, services, tax and payment"></a>
-        <a class="shot" href="img/treadbay-inventory.webp"><img loading="lazy" decoding="async" src="img/treadbay-inventory-800.webp" width="800" height="500" alt="Inventory list with low-stock items highlighted"></a>
-        <a class="shot" href="img/treadbay-reports.webp"><img loading="lazy" decoding="async" src="img/treadbay-reports-800.webp" width="800" height="500" alt="Revenue and profit chart by day"></a>
+        <a class="shot" href="img/treadbay-ticket.webp?v=2"><img loading="lazy" decoding="async" src="img/treadbay-ticket-800.webp?v=2" width="800" height="500" alt="A ticket with its services, a chat between coworkers, and a payment history with a voided payment and a refund"></a>
+        <a class="shot" href="img/treadbay-inventory.webp?v=2"><img loading="lazy" decoding="async" src="img/treadbay-inventory-800.webp?v=2" width="800" height="500" alt="Inventory list with low-stock items highlighted"></a>
+        <a class="shot" href="img/treadbay-reports.webp?v=2"><img loading="lazy" decoding="async" src="img/treadbay-reports-800.webp?v=2" width="800" height="500" alt="Revenue and profit chart by day"></a>
       </div>
       <p class="note">Screenshots use made-up customers and sales.</p>
-      <ul class="tags"><li>React</li><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Docker</li><li>Jenkins</li><li>Selenium</li><li>Twilio API</li></ul>
+      <ul class="tags"><li>React</li><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Docker</li><li>Jenkins</li><li>Selenium</li><li>Twilio API</li><li>Wheel-Size API</li></ul>
       <p class="links"><a href="https://treadbay.alisadco.com">Open the live app</a><a href="https://github.com/alisadco/TreadBay">View code</a></p>
+      <details class="login">
+        <summary>Test login</summary>
+        <dl>
+          <div><dt>Email</dt><dd>test@example.com</dd></div>
+          <div><dt>Password</dt><dd>TestPass123</dd></div>
+        </dl>
+      </details>
     </article>
 
     <article class="project">
